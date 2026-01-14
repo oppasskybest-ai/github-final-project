@@ -1,12 +1,16 @@
-# GitHub Final Project
+# Introduction to Git and GitHub
 
-This repository is created as part of the Coursera GitHub final project.
+## Simple Interest Calculator
 
-## Description
-This project demonstrates the use of GitHub for version control, collaboration, and open-source project management.
+A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
 
-## Author
-Opeyemi Omosehin
+```
+Input:
+   p, principal amount
+   t, time period in years
+   r, annual rate of interest
+Output
+   simple interest = p*t*r
+```
 
-## License
-This project is licensed under the Apache License 2.0.
+_© 2022 XYZ, Inc._
